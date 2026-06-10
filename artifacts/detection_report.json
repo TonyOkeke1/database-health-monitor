@@ -1,0 +1,17 @@
+{
+  "flag_zscore": {
+    "precision": 0.977,
+    "recall": 1.0,
+    "alerts": 86
+  },
+  "flag_iforest": {
+    "precision": 0.694,
+    "recall": 1.0,
+    "alerts": 121
+  },
+  "flag_any": {
+    "precision": 0.683,
+    "recall": 1.0,
+    "alerts": 123
+  }
+}
